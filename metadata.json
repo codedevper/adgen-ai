@@ -1,0 +1,8 @@
+{
+  "name": "AdGen AI - เครื่องมือสร้างโฆษณาอัจฉริยะ",
+  "description": "An AI-powered marketing suite that generates high-converting ad copies and visual concepts for products using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
